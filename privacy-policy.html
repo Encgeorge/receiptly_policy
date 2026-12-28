@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Receiptly</title>
+  <style>
+    :root {
+      --bg: #f6fbf8;
+      --card: #ffffff;
+      --text: #171d1b;
+      --muted: #4b5c56;
+      --accent: #006c51;
+      --border: #dbe5e0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1513;
+        --card: #171d1b;
+        --text: #dfe4e1;
+        --muted: #a9b5b0;
+        --accent: #87d6ba;
+        --border: #2c3532;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+    }
+    h1 { color: var(--accent); margin-top: 0; }
+    h2 { margin-top: 28px; font-size: 1.15rem; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 24px; }
+    a { color: var(--accent); }
+    code {
+      background: rgba(0, 108, 81, 0.1);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Receiptly</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 26, 2026<br />
+      <strong>Developer:</strong> [Your Name / Company Name]<br />
+      <strong>Contact:</strong> [your-support-email@example.com]
+    </p>
+
+    <p>Receiptly is an offline-first personal expense tracker and receipt scanner. Protecting your privacy is a core principle of the app.</p>
+
+    <h2>1. Data Stored Locally on Your Device</h2>
+    <p>All receipts, merchant names, dates, amounts, line items, notes, categories, monthly budgets, and captured receipt photos are stored exclusively on your device in local app storage. The developer does not operate backend servers and has no access to your data.</p>
+
+    <h2>2. Camera &amp; Photo Access</h2>
+    <ul>
+      <li><strong>Camera Permission (<code>android.permission.CAMERA</code>):</strong> Used strictly to capture photos of paper receipts when you initiate a scan. Photos are saved privately on your device.</li>
+      <li><strong>Photo Picker:</strong> Uses the Android system Photo Picker so Receiptly only receives access to the specific receipt photo you select.</li>
+    </ul>
+
+    <h2>3. On-Device OCR (Default Mode)</h2>
+    <p>By default, Receiptly processes receipt images completely offline on your device using Google ML Kit Text Recognition. No receipt data leaves your device in Offline ML Kit mode.</p>
+
+    <h2>4. Optional AI Receipt Parsing (Bring Your Own API Key)</h2>
+    <p>Receiptly allows you to optionally configure your own API key for <strong>Google Gemini</strong> or <strong>DeepSeek</strong> in Settings:</p>
+    <ul>
+      <li>Your API key is encrypted on-device using Android Keystore (<code>EncryptedSharedPreferences</code>).</li>
+      <li>Only when you explicitly select Gemini or DeepSeek and save your own API key is a compressed receipt image sent directly from your device over HTTPS to the selected provider (<code>generativelanguage.googleapis.com</code> or <code>api.deepseek.com</code>) solely to parse receipt fields.</li>
+      <li>You may clear your API key or switch back to <strong>Offline ML Kit</strong> at any time in Settings.</li>
+    </ul>
+
+    <h2>5. CSV Export</h2>
+    <p>When exporting expenses to CSV, Receiptly writes the file only to the location you select using Android's Storage Access Framework.</p>
+
+    <h2>6. No Accounts, Ads, or Analytics</h2>
+    <p>Receiptly does not require sign-in, displays no ads, and includes no third-party analytics or tracking SDKs.</p>
+
+    <h2>7. Data Deletion</h2>
+    <p>Delete individual receipts inside the app, clear API keys in Settings, or remove all data by uninstalling Receiptly or clearing app storage in Android Settings.</p>
+
+    <h2>8. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact: <strong>[your-support-email@example.com]</strong>.</p>
+  </main>
+</body>
+</html>
